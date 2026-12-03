@@ -12,7 +12,7 @@ The app runs on its permanent Hook + Ladder server under the Full Care plan. Eac
 | Backups | Automatic off-site server backup every day at 07:06 UTC, kept for 3 weeks; latest app backup 2 December 2026 |
 | Updates | WordPress 7.1.5, theme and all 16 plugins up to date. WordPress applies security releases on its own; other updates are applied on request, on the test copy first |
 | Uptime | Monitored every 5 minutes by UptimeRobot, with email alerts to the H+L team. 100% uptime, no incidents |
-| Security | Patchstack vulnerability scan: core, theme and every plugin **Secure**. Server malware protection (Imunify360) active. WordPress Site Health: **Good** |
+| Security | Patchstack vulnerability scan: core, theme and every plugin **Secure**. Server firewall (Imunify360) active. WordPress Site Health: **Good** |
 | Speed | GTmetrix **A** (97% performance, 99% structure). PageSpeed desktop **95**, mobile **66**, no layout shift |
 | Guest flows | Today, Explore, Book, My Stay, Resort, Hosts and every Menu load correctly, with no errors, as the Team Preview stay |
 | Bookings | 43 requests since go-live: 40 confirmed, 2 declined with a reason, 1 pending. 60 stays created |
